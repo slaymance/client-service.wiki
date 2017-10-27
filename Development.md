@@ -1,6 +1,12 @@
 # Table of Contents
+1. [Usage](#usage)
 1. [NPM Package Manager](#npm-package-manager-(package-manager-package-manager-package-manager...))
 1. [Airbnb Style Guide](#airbnb-style-guide)
+
+## Usage
+For development:
+- npm start: start node server using [*nodemon*](https://nodemon.io/)
+- npm test: run [*mocha*](https://mochajs.org/) tests for server, database, and [*GraphQL*](http://graphql.org/) endpoints
 
 ## NPM Package Manager (Package Manager Package Manager Package Manager...)
 The repository is configured to work with the *node_modules* directory created by [NPM](https://www.npmjs.com/) package manager. If using another package manager, you will need to refer to official documentation for packages for proper configuration.
