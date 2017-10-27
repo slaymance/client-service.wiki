@@ -1,3 +1,6 @@
+# Table of Contents
+1. [User Information](#user-information)
+
 ## User Information
 The user information is stored in a [PostgresQL](https://www.postgresql.org/) database. Refer to the table below for guidance on the users table schema:
 
