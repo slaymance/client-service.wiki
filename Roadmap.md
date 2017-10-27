@@ -1,6 +1,37 @@
-| Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 | Sprint 6 | Sprint 7 | Sprint 8 | Sprint 9 | Sprint 10 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Set up file structure | Set up Postgres schema | Write script for data generation |  |  |  |  |  |  |  |
-| Set up express server | Set up GraphQL endpoint | Create Roadmaps |
-| Set up Airbnb linter | Write db, server, and GraphQL tests | Generate Postgres data |
-| Make app plan for service | Update README with db, server, and GraphQL info | Add initial data to Kibana dashboard |
+### Sprint 4: 10/20/17 - 10/21/17
+| Server | Data | General |
+| --- | --- | --- |
+| Expand upon GraphQL querying | Set up ElasticSearch/Kibana with user data | Look into AWS message bus structure | 
+| Build endpoint to interact with playlist data | Start building ES search indexing for playlist data | Look into Docker containerization |
+|  | Make data scripting more efficient |  |
+
+### Sprint 3: 10/25/17 - 10/26/17
+| Server | Data | General |
+| --- | --- | --- |
+|  | Finish script for user data generation | Create Roadmaps | 
+|  | Start generating Postgres user data | Create standup structure |
+|  | Add user data to ElasticSearch/Postgres | Schedule standups/sprint plans |
+|  | Write Script tests |  |
+
+### Sprint 2: 10/23/17 - 10/24/17
+| Server | Data | General |
+| --- | --- | --- |
+| Set up GraphQL | Set up Postgres schema | Update README with implementations | 
+| Write GraphQL user query endpoint | Write database tests |  |
+| Write GraphQL tests | Start writing script for user data generation |  |
+
+### Sprint 1: 10/20/17 - 10/21-17
+| Server | Data | General |
+| --- | --- | --- |
+| Set up express server |  | Set up file structure | 
+| Write server tests |  | Set up tech stack |
+|  |  | Set up Airbnb linter |
+|  |  | Make app plan for service |
+
+### Sprint 0: 10/18/17 - 10/19/17
+| Server | Data | General |
+| --- | --- | --- |
+|  |  |  | 
+|  |  |  |
+|  |  |  |
+|  |  |  |
