@@ -1,4 +1,24 @@
-### Sprint 4: 10/20/17 - 10/21/17
+### Sprint 7: 11/03/17 - 11/04/17
+| Server | Data | General |
+| --- | --- | --- |
+| Set up GraphQL with SQS | Refactor locations to GPS coords | Deploy to AWS | 
+|  | Implement npm ElasticSearch package | Add more metrics to ElasticSearch |
+|  | Consume music data |  |
+
+### Sprint 6: 11/01/17 - 11/02/17
+| Server | Data | General |
+| --- | --- | --- |
+| Refactor SQS |  |  |
+| Refactor GraphQL user queries |  |  |
+| Write GraphQL tests |  |  |
+| Write SQS tests |  |  |
+
+### Sprint 5: 10/30/17 - 10/31/17
+| Server | Data | General |
+| --- | --- | --- |
+| Set up SQS |  | Docker containerization | 
+
+### Sprint 4: 10/27/17 - 10/28/17
 | Server | Data | General |
 | --- | --- | --- |
 | Expand upon GraphQL querying | Set up ElasticSearch/Kibana with user data | Look into AWS message bus structure | 
